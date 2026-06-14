@@ -5,7 +5,7 @@ import pandas as pd
 import itertools
 
 # local library
-from utils.processing import rating_processing
+from recscratch.utils.processing import rating_processing
 
 
 def filter_by(df, filter_by_df, filter_by_cols):

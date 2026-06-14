@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -:*)",
+      "Bash(python -c \"import recscratch; print\\(''''OK'''', recscratch.__version__\\); print\\([n for n in recscratch.__all__]\\)\")",
+      "Bash(python _smoke.py)",
+      "Bash(python _diag.py)",
+      "Bash(python _isolate.py)",
+      "Bash(python -c \"import recscratch as R; print\\(''''version'''', R.__version__\\); print\\(''''exports'''', len\\(R.__all__\\)\\)\")",
+      "Bash(rm -f _smoke.py _diag.py _isolate.py)",
+      "Bash(ls *.py)"
+    ]
+  }
+}
