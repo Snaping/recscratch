@@ -1,9 +1,7 @@
-argparse
-pandas
-sklearn
-math
 numpy
+scipy
+pandas
+scikit-learn
 tqdm
-sklearn
-re
-itertools
+matplotlib
+nltk
